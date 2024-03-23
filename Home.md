@@ -2,7 +2,7 @@
 
 [Top Benefits of Using AI in Healthcare](#Top-Benefits-of-Using-AI-in-Healthcare)
 
-[Improved Diagnostics and Early Detection)(#Improved-Diagnostics-and-Early-Detection)
+[Improved Diagnostics and Early Detection](#Improved-Diagnostics-and-Early-Detection)
 
 
 
