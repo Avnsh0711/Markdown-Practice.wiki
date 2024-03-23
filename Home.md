@@ -2,8 +2,9 @@
 
 [Top Benefits of Using AI in Healthcare](#Top-Benefits-of-Using-AI-in-Healthcare)
 
-
 [Improved Diagnostics and Early Detection)(#Improved-Diagnostics-and-Early-Detection)
+
+
 
 ![fortuner](https://github.com/Avnsh0711/Markdown-Practice/blob/main/Fortuner%20Black%20-%20Blue%20Sky%20Background.jpg)
 
