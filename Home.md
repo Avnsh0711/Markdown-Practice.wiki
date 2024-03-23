@@ -1,5 +1,7 @@
 # 6 Benefits of Using AI in Healthcare
 
+![fortuner](https://github.com/Avnsh0711/Markdown-Practice)
+
 In the landscape of modern healthcare, the integration of Artificial Intelligence (AI) has emerged as a transformative force, revolutionizing the way medical professionals diagnose, treat, and manage various conditions. From streamlining administrative tasks to enhancing patient care, the adoption of AI technologies presents a multitude of advantages that are reshaping the healthcare industry. Here are six key benefits of incorporating AI into healthcare practices:
 
 ## Top Benefits of Using AI in Healthcare
