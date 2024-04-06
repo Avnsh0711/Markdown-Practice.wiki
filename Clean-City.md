@@ -1,6 +1,6 @@
 # The Pioneers of Cleanliness: Top 5 Cleanest Cities in India in 2024
 
-
+![clean city](https://github.com/Avnsh0711/Markdown-Practice/blob/main/clean%20city.jpeg)
 
 In the quest for sustainable development and environmental preservation, cleanliness has emerged as a paramount concern for cities across the globe. In India, where rapid urbanization and population growth present unique challenges, several cities have made remarkable strides in maintaining cleanliness and hygiene standards. As we delve into 2024, let's explore the top five cleanest cities in India, setting the bar high for cleanliness and urban livability.
 
