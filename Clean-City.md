@@ -39,3 +39,7 @@ Renowned for its rich cultural heritage and clean surroundings, Mysuru continues
 ## The Bottom Line
 
 In conclusion, the top five cleanest cities in India in 2024 exemplify the power of effective governance, community participation, and innovative solutions in achieving urban cleanliness and hygiene. These cities serve as shining beacons of inspiration for others, demonstrating that with concerted efforts and commitment, the goal of a clean and sustainable urban environment is within reach. As India continues its journey towards a cleaner future, these cities stand as testament to the transformative potential of collective action and progressive urban planning.
+
+If you have any questions about cleanest cities in India, you can send that query to:
+
+[Click here](mailto:avinash1415@gmail.com)
