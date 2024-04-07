@@ -10,7 +10,7 @@ Serial no. | Cleanest Cities in India in 2024
 --- | ---
  1 | [Indore](#Indore)
  2 | [Surat](#Surat)
- 3 | [Navi-Mumbai](#NaviMumbai)
+ 3 | [NaviMumbai](#NaviMumbai)
  4 | [Chandrapur](#Chandrapur)
  5 | [Mysuru](#Mysuru)
  
